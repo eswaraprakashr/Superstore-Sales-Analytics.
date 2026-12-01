@@ -4,7 +4,6 @@
 
 This portfolio project analyzes a Superstore dataset containing **9,994 rows**. It uses Python and Pandas, MySQL, and Power BI to explore sales and business performance. The Power BI report presents the analysis across six pages with interactive slicers.
 
-> Replace this overview with a brief description of the dataset source and business context if you have those details.
 
 ## Project Objectives
 
