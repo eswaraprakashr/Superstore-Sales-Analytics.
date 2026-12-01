@@ -15,7 +15,6 @@ The report is organized to help explore:
 - Product performance
 - Geographic performance
 
-These are the analysis areas represented by the report pages. Add specific business questions here if you documented them during the project.
 
 ## Dataset
 
@@ -31,7 +30,6 @@ These are the analysis areas represented by the report pages. Add specific busin
 - **Power BI** for data modeling, DAX measures, and interactive reporting
 - **Data model:** dimension tables connected to a `Fact_Sales` table
 
-Add the names of the dimension tables and the main DAX measures here when you are ready to document them.
 
 ## Power BI Report
 
@@ -44,11 +42,8 @@ The report contains six pages:
 5. **Product Performance**
 6. **Geographical View**
 
-Interactive slicers let viewers filter the report. Add the slicer fields here if you want to make the report controls explicit.
 
 ### Report Screenshots
-
-Add screenshots to the `Screenshots/` folder, then replace the paths below with the actual image filenames. Remove any entries that do not match your files.
 
 - Overview: "Landing Page".png`
 - Sales Analysis: `Screenshots/[Sales-analysis-image].png`
@@ -59,7 +54,6 @@ Add screenshots to the `Screenshots/` folder, then replace the paths below with 
 
 ## Repository Structure
 
-The folder names below reflect the project folders you confirmed. Add `Documentation/` only if you create that folder; otherwise keep this README at the project root.
 
 ```text
 Superstore-Sales-Analysis/
@@ -73,7 +67,6 @@ Superstore-Sales-Analysis/
 
 ## Key Findings
 
-Add verified results from your analysis here. No business results are stated yet because the actual dashboard findings have not been provided.
 
 - **Sales:** Sales Per Customer - 1.39K , Total Sales - 1.10M 
 - **Profitability:** Total Profit - 132.75k , Profit Growth - 5.3 %
@@ -81,7 +74,6 @@ Add verified results from your analysis here. No business results are stated yet
 - **Products:** Most Selling product - Cannon image class 2200
 - **Geography:** Top City - New York , Top State - California 
 
-Where possible, include the metric, comparison or time period, and relevant filter context so each finding can be checked against the report.
 
 ## Conclusion and Recommendations
 
